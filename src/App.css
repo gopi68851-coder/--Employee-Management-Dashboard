@@ -1,0 +1,196 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.navbar {
+  background: #172554;
+  color: white;
+  padding: 22px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a.active {
+  color: #facc15;
+  border-bottom: 3px solid #facc15;
+  padding-bottom: 7px;
+}
+
+.container {
+  padding: 40px;
+}
+
+.container h1 {
+  color: #172554;
+  margin-bottom: 15px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.summary-card {
+  background: white;
+  padding: 35px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000015;
+}
+
+.summary-card h2 {
+  color: #2563eb;
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.welcome {
+  background: white;
+  padding: 30px;
+  margin-top: 35px;
+  border-radius: 12px;
+}
+
+.welcome h2 {
+  margin-bottom: 12px;
+  color: #1e40af;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 25px;
+}
+
+th, td {
+  padding: 17px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background: #1e40af;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #eff6ff;
+}
+
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.project-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000015;
+  border-left: 5px solid #2563eb;
+}
+
+.project-card h2 {
+  color: #1e40af;
+  margin-bottom: 15px;
+}
+
+.project-card p {
+  margin: 12px 0;
+}
+
+.status {
+  color: #15803d;
+  font-weight: bold;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.login-box {
+  background: white;
+  width: 350px;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #00000020;
+}
+
+.login-box h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 13px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 13px;
+  background: #1e40af;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.login-box button:hover {
+  background: #172554;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .dashboard-cards,
+  .project-container {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 20px;
+    overflow-x: auto;
+  }
+}
